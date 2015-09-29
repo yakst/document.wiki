@@ -18,11 +18,16 @@ echo "hello, world"
 ```
 </pre>
 
-```
+コードハイライトの言語指定などの、ブロックの前に付与するコメントは利用できません。
+※コードハイライトの言語は自動判定です。
+
+<pre>
+```ruby:qiita.rb # ここに書くと想定通りに動かなくなります。
 #!/bin/bash
 
-echo "hello, world"
+echo "hello, world" 
 ```
+</pre>
 
 ## 行内のコードブロックの記載
 
