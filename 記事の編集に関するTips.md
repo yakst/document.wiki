@@ -18,6 +18,12 @@ echo "hello, world"
 ```
 </pre>
 
+```
+#!/bin/bash
+
+echo "hello, world"
+```
+
 ## 行内のコードブロックの記載
 
 
