@@ -1,1 +1,1 @@
-Welcome to the document wiki!
+- [句点の打ち方　基本編](http://blogs.itmedia.co.jp/editech/2012/03/post-397f.html)
