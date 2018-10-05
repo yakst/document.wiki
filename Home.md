@@ -7,4 +7,3 @@
 - [レビューする](https://github.com/yakst/document/wiki/%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%99%E3%82%8B)
   - 他の人が翻訳した記事をレビューする際の注意点
 
-- [句点の打ち方　基本編](http://blogs.itmedia.co.jp/editech/2012/03/post-397f.html)
